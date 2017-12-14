@@ -30,7 +30,7 @@ phpbrew install 5.4.45 +default+opcache+fpm+mysql+gd
 
 ## 5.3.29
 ```
-phpbrew install 5.3.29 +default+opcache+fpm+mysql+gd
+phpbrew install 5.3.29 +default+opcache+fpm+mysql+gd=shared
 ``` 
 
 ```
@@ -38,6 +38,8 @@ phpbrew ext install imagick 3.0.1
 ```
 
 ## 5.2.17
+
+Neither `gd` or `imagick` working atm
 
 ### Patches
 * https://raw.githubusercontent.com/Automattic/jetpack/master/tests/patches/openssl.patch
